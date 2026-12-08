@@ -1,0 +1,612 @@
+{
+  "export": {
+    "filesSelection": [
+      {
+        "path": ".curseclient",
+        "isSelected": false
+      },
+      {
+        "path": "assets",
+        "isSelected": false
+      },
+      {
+        "path": "assets\\galacticraftMaps",
+        "isSelected": false
+      },
+      {
+        "path": "config",
+        "isSelected": true
+      },
+      {
+        "path": "config\\appleskin.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\aquaculture.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\betterbiomeblend.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\corpse.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\craftingtweaks.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\creativecore-client.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\creativecore.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\e4mc-retro",
+        "isSelected": true
+      },
+      {
+        "path": "config\\e4mc-retro\\e4mc-retro.toml",
+        "isSelected": true
+      },
+      {
+        "path": "config\\elevatorid.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\entityculling.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fermiumbooter.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\forge.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\forgeChunkLoading.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fpsreducer",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fpsreducer\\fpsreducer.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\fw.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\Galacticraft",
+        "isSelected": true
+      },
+      {
+        "path": "config\\Galacticraft\\chunkloading.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\Galacticraft\\core.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\Galacticraft\\energy.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\Galacticraft\\MicdoodleCore.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\Galacticraft\\planets.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\battery.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\blast.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\blocks.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\client.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\debug.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\emp_tower.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\explosive_reg.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\flying_blocks.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\item.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\launcher.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\main.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\missile.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\mods",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\mods\\jei.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\radar.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\icbmclassic\\thread.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jade.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\itemBlacklist.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\jei.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\searchColors.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\jei\\worldSettings.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\mixinbooter.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\neat.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\normalasm",
+        "isSelected": true
+      },
+      {
+        "path": "config\\normalasm\\methods-stable_39.csv",
+        "isSelected": true
+      },
+      {
+        "path": "config\\normalasm.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\nothirium.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\particleculling.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\renderlib.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\securitycraft.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "config\\splash.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\vintagefix.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\voicechat",
+        "isSelected": true
+      },
+      {
+        "path": "config\\voicechat\\category-volumes.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\voicechat\\player-volumes.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\voicechat\\translations.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\voicechat\\username-cache.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\voicechat\\voicechat-client.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\voicechat\\voicechat-server.properties",
+        "isSelected": true
+      },
+      {
+        "path": "config\\waila",
+        "isSelected": true
+      },
+      {
+        "path": "config\\waila\\theme",
+        "isSelected": true
+      },
+      {
+        "path": "config\\waila\\theme\\dark.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\waila\\theme\\vanilla.json",
+        "isSelected": true
+      },
+      {
+        "path": "config\\waila\\waila.cfg",
+        "isSelected": true
+      },
+      {
+        "path": "crash-reports",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2026-12-08_09.17.53-client.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2026-12-08_09.19.23-client.txt",
+        "isSelected": false
+      },
+      {
+        "path": "crash-reports\\crash-2026-12-08_09.20.07-client.txt",
+        "isSelected": false
+      },
+      {
+        "path": "datapacks",
+        "isSelected": true
+      },
+      {
+        "path": "downloads",
+        "isSelected": false
+      },
+      {
+        "path": "logs",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2026-12-08-1.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2026-12-08-2.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2026-12-08-3.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2026-12-08-4.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2026-12-08-5.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2026-12-08-6.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\2026-12-08-7.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\cf-logs",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\cf-logs\\cf-logs-minecraft-2026-12-08_09-20-12.zip",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-1.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-2.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-3.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-4.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug-5.log.gz",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\debug.log",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\fermiumbooter.log",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\instance_audit.txt",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\latest.log",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\mixinbooter.log",
+        "isSelected": false
+      },
+      {
+        "path": "logs\\stdout-logs.txt",
+        "isSelected": false
+      },
+      {
+        "path": "minecraftinstance.json",
+        "isSelected": false
+      },
+      {
+        "path": "mods",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\_MixinBootstrap-1.1.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\!configanytime-3.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\!mixinbooter-12.7.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\!Red-Core-MC-1.8-1.12-0.7.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\[___MixinCompat-1.1-1.12.2___].jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\[1.12.2] SecurityCraft v1.10.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\00FermiumBooter-1.6.6.jar.disabled",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Alfheim-1.6.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\AppleSkin-mc1.12-1.0.14.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Aquaculture-1.12.2-1.6.8.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\betterbiomeblend-1.12.2-1.2.1-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Clumps-3.1.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\corpse-1.12.2-1.0.8.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\CraftingTweaks_1.12.2-8.1.9.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\CreativeCore_v1.10.71_mc1.12.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\e4mc-retro_forge-1.1.0+1.9-1.12.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ElevatorMod-1.12.2-1.3.14.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\EntityCulling-1.12.2-6.5.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\fermiumasm-5.31.jar.disabled",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\FpsReducer-mc1.12.2-1.20.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\FullscreenWindowed-1.12-1.6.0-1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\fusion-1.3.17-forge-mc1.12.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Galacticraft-1.12.2-4.0.7.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Hwyla-1.8.26-B41_1.12.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\ICBM-classic-1.12.2-6.5.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Jade-0.1.0.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\jei_1.12.2-4.24.0.1043.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\medievalfurnishings-forge-1.12.2-0.1.41.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\MouseTweaks-2.10-mc1.12.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Neat 1.4-17.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\Nothirium-1.12.2-0.4.9-beta.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\particleculling-1.12.2-v1.4.3.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\rechiseled-1.2.6b-forge-mc1.12.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\RenderLib-1.12.2-1.4.5.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\SpaceAmbient-1.12.2-0.0.1.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\spark-forge.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\supermartijn642configlib-1.1.8-forge-mc1.12.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\supermartijn642corelib-1.1.27-forge-mc1.12.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\vintagefix-0.7.2.jar",
+        "isSelected": true
+      },
+      {
+        "path": "mods\\voicechat-forge-1.12.2-2.6.22.jar",
+        "isSelected": true
+      },
+      {
+        "path": "options.txt",
+        "isSelected": false
+      },
+      {
+        "path": "resourcepacks",
+        "isSelected": true
+      },
+      {
+        "path": "shaderpacks",
+        "isSelected": true
+      },
+      {
+        "path": "usercache.json",
+        "isSelected": false
+      },
+      {
+        "path": "usernamecache.json",
+        "isSelected": false
+      },
+      {
+        "path": "vintagefix",
+        "isSelected": false
+      },
+      {
+        "path": "vintagefix\\out",
+        "isSelected": false
+      },
+      {
+        "path": "vintagefix\\transformerCache",
+        "isSelected": false
+      },
+      {
+        "path": "vintagefix\\transformerCache\\jarDiscoverer.cache",
+        "isSelected": false
+      }
+    ],
+    "recommendedRam": 8192,
+    "enableRecommendedRam": true
+  }
+}

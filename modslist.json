@@ -1,0 +1,169 @@
+{
+  "instance": "Copy NG [BETA]",
+  "author": "neo.phit",
+  "minecraft": "1.12.2",
+  "loader": "forge-14.23.5.2859",
+  "count": 40,
+  "mods": [
+    {
+      "file": "!configanytime-3.0.jar",
+      "enabled": true
+    },
+    {
+      "file": "!mixinbooter-12.7.jar",
+      "enabled": true
+    },
+    {
+      "file": "!Red-Core-MC-1.8-1.12-0.7.1.jar",
+      "enabled": true
+    },
+    {
+      "file": "00FermiumBooter-1.6.6.jar",
+      "enabled": false
+    },
+    {
+      "file": "Alfheim-1.6.jar",
+      "enabled": true
+    },
+    {
+      "file": "AppleSkin-mc1.12-1.0.14.jar",
+      "enabled": true
+    },
+    {
+      "file": "Aquaculture-1.12.2-1.6.8.jar",
+      "enabled": true
+    },
+    {
+      "file": "betterbiomeblend-1.12.2-1.2.1-forge.jar",
+      "enabled": true
+    },
+    {
+      "file": "Clumps-3.1.2.jar",
+      "enabled": true
+    },
+    {
+      "file": "corpse-1.12.2-1.0.8.jar",
+      "enabled": true
+    },
+    {
+      "file": "CraftingTweaks_1.12.2-8.1.9.jar",
+      "enabled": true
+    },
+    {
+      "file": "CreativeCore_v1.10.71_mc1.12.2.jar",
+      "enabled": true
+    },
+    {
+      "file": "e4mc-retro_forge-1.1.0+1.9-1.12.2.jar",
+      "enabled": true
+    },
+    {
+      "file": "ElevatorMod-1.12.2-1.3.14.jar",
+      "enabled": true
+    },
+    {
+      "file": "EntityCulling-1.12.2-6.5.0.jar",
+      "enabled": true
+    },
+    {
+      "file": "fermiumasm-5.31.jar",
+      "enabled": false
+    },
+    {
+      "file": "FpsReducer-mc1.12.2-1.20.jar",
+      "enabled": true
+    },
+    {
+      "file": "FullscreenWindowed-1.12-1.6.0-1.jar",
+      "enabled": true
+    },
+    {
+      "file": "fusion-1.3.17-forge-mc1.12.jar",
+      "enabled": true
+    },
+    {
+      "file": "Galacticraft-1.12.2-4.0.7.jar",
+      "enabled": true
+    },
+    {
+      "file": "Hwyla-1.8.26-B41_1.12.2.jar",
+      "enabled": true
+    },
+    {
+      "file": "ICBM-classic-1.12.2-6.5.5.jar",
+      "enabled": true
+    },
+    {
+      "file": "Jade-0.1.0.jar",
+      "enabled": true
+    },
+    {
+      "file": "jei_1.12.2-4.24.0.1043.jar",
+      "enabled": true
+    },
+    {
+      "file": "medievalfurnishings-forge-1.12.2-0.1.41.jar",
+      "enabled": true
+    },
+    {
+      "file": "MouseTweaks-2.10-mc1.12.2.jar",
+      "enabled": true
+    },
+    {
+      "file": "Neat 1.4-17.jar",
+      "enabled": true
+    },
+    {
+      "file": "Nothirium-1.12.2-0.4.9-beta.jar",
+      "enabled": true
+    },
+    {
+      "file": "particleculling-1.12.2-v1.4.3.jar",
+      "enabled": true
+    },
+    {
+      "file": "rechiseled-1.2.6b-forge-mc1.12.jar",
+      "enabled": true
+    },
+    {
+      "file": "RenderLib-1.12.2-1.4.5.jar",
+      "enabled": true
+    },
+    {
+      "file": "SpaceAmbient-1.12.2-0.0.1.jar",
+      "enabled": true
+    },
+    {
+      "file": "spark-forge.jar",
+      "enabled": true
+    },
+    {
+      "file": "supermartijn642configlib-1.1.8-forge-mc1.12.jar",
+      "enabled": true
+    },
+    {
+      "file": "supermartijn642corelib-1.1.27-forge-mc1.12.jar",
+      "enabled": true
+    },
+    {
+      "file": "vintagefix-0.7.2.jar",
+      "enabled": true
+    },
+    {
+      "file": "voicechat-forge-1.12.2-2.6.22.jar",
+      "enabled": true
+    },
+    {
+      "file": "[1.12.2] SecurityCraft v1.10.1.jar",
+      "enabled": true
+    },
+    {
+      "file": "[___MixinCompat-1.1-1.12.2___].jar",
+      "enabled": true
+    },
+    {
+      "file": "_MixinBootstrap-1.1.0.jar",
+      "enabled": true
+    }
+  ]
+}
