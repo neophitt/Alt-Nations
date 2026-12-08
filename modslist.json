@@ -3,7 +3,7 @@
   "author": "neo.phit",
   "minecraft": "1.12.2",
   "loader": "forge-14.23.5.2859",
-  "count": 40,
+  "count": 58,
   "mods": [
     {
       "file": "!configanytime-3.0.jar",
@@ -18,8 +18,16 @@
       "enabled": true
     },
     {
-      "file": "00FermiumBooter-1.6.6.jar",
-      "enabled": false
+      "file": "[1.12.2] SecurityCraft v1.10.1.jar",
+      "enabled": true
+    },
+    {
+      "file": "[___MixinCompat-1.1-1.12.2___].jar",
+      "enabled": true
+    },
+    {
+      "file": "_MixinBootstrap-1.1.0.jar",
+      "enabled": true
     },
     {
       "file": "Alfheim-1.6.jar",
@@ -39,6 +47,22 @@
     },
     {
       "file": "Clumps-3.1.2.jar",
+      "enabled": true
+    },
+    {
+      "file": "CodeChickenLib-1.12.2-3.2.3.358-universal.jar",
+      "enabled": true
+    },
+    {
+      "file": "CoFHCore-1.12.2-4.6.6.1-universal.jar",
+      "enabled": true
+    },
+    {
+      "file": "CoFHWorld-1.12.2-1.4.0.1-universal.jar",
+      "enabled": true
+    },
+    {
+      "file": "CookingForBlockheads_1.12.2-6.5.0.jar",
       "enabled": true
     },
     {
@@ -66,11 +90,23 @@
       "enabled": true
     },
     {
-      "file": "fermiumasm-5.31.jar",
-      "enabled": false
+      "file": "foamfix-0.10.15-1.12.2.jar",
+      "enabled": true
+    },
+    {
+      "file": "Forgelin-1.8.4.jar",
+      "enabled": true
     },
     {
       "file": "FpsReducer-mc1.12.2-1.20.jar",
+      "enabled": true
+    },
+    {
+      "file": "FTBLib-5.4.7.2.jar",
+      "enabled": true
+    },
+    {
+      "file": "FTBUtilities-5.4.1.131.jar",
       "enabled": true
     },
     {
@@ -94,6 +130,14 @@
       "enabled": true
     },
     {
+      "file": "ImmersiveEngineering-0.12-98.jar",
+      "enabled": true
+    },
+    {
+      "file": "industrialforegoing-1.12.2-1.12.13-237.jar",
+      "enabled": true
+    },
+    {
       "file": "Jade-0.1.0.jar",
       "enabled": true
     },
@@ -102,7 +146,31 @@
       "enabled": true
     },
     {
+      "file": "journeymap-forge-1.12.2-6.0.12.jar",
+      "enabled": true
+    },
+    {
+      "file": "mcw-paintings-1.0.5-1.12.2forge.jar",
+      "enabled": true
+    },
+    {
       "file": "medievalfurnishings-forge-1.12.2-0.1.41.jar",
+      "enabled": true
+    },
+    {
+      "file": "Mekanism-1.12.2-9.8.3.390.jar",
+      "enabled": true
+    },
+    {
+      "file": "MekanismTools-1.12.2-9.8.3.390.jar",
+      "enabled": true
+    },
+    {
+      "file": "mekores-2.0.13.jar",
+      "enabled": true
+    },
+    {
+      "file": "Modern-Warfare-Cubed-0.1.9.jar",
       "enabled": true
     },
     {
@@ -118,11 +186,19 @@
       "enabled": true
     },
     {
+      "file": "obfuscate-0.4.2-1.12.2.jar",
+      "enabled": true
+    },
+    {
       "file": "particleculling-1.12.2-v1.4.3.jar",
       "enabled": true
     },
     {
       "file": "rechiseled-1.2.6b-forge-mc1.12.jar",
+      "enabled": true
+    },
+    {
+      "file": "RedstoneFlux-1.12-2.1.1.1-universal.jar",
       "enabled": true
     },
     {
@@ -146,23 +222,19 @@
       "enabled": true
     },
     {
-      "file": "vintagefix-0.7.2.jar",
+      "file": "tesla-core-lib-1.12.2-1.0.18.jar",
+      "enabled": true
+    },
+    {
+      "file": "VanillaFix-1.0.10-150.jar",
+      "enabled": true
+    },
+    {
+      "file": "vehicle-mod-0.44.1-1.12.2.jar",
       "enabled": true
     },
     {
       "file": "voicechat-forge-1.12.2-2.6.22.jar",
-      "enabled": true
-    },
-    {
-      "file": "[1.12.2] SecurityCraft v1.10.1.jar",
-      "enabled": true
-    },
-    {
-      "file": "[___MixinCompat-1.1-1.12.2___].jar",
-      "enabled": true
-    },
-    {
-      "file": "_MixinBootstrap-1.1.0.jar",
       "enabled": true
     }
   ]
