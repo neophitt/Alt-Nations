@@ -1,8 +1,8 @@
-# NG Copypack
+# Alt Nations 🐦‍🔥
 
 > **Un modpack communautaire indépendant pour Minecraft 1.12.2 — actuellement en bêta.**
 
-NG Copypack propose une expérience moddé à explorer en solo ou à partager avec ses amis : construction, décoration, exploration spatiale et quelques outils de confort et de performance. Il s’inspire d’une envie de retrouver certains grands thèmes de jeu, mais reste un projet indépendant et ne cherche pas à recréer un serveur existant.
+Alt Nations propose une expérience moddé à explorer en solo ou à partager avec ses amis : construction, décoration, exploration spatiale et quelques outils de confort et de performance. Il s’inspire d’une envie de retrouver certains grands thèmes de jeu, mais reste un projet indépendant et ne cherche pas à recréer un serveur existant.
 
 ## ⚠️ Indépendance et marques
 
@@ -41,7 +41,7 @@ Minecraft 1.12.2 est une ancienne version : vérifiez la version de Java demand�
 
 ## 🖥️ Jouer à plusieurs
 
-Pour une partie avec Essential, chaque joueur doit disposer d’une configuration compatible du pack. L’hôte lance un monde solo puis invite ses amis depuis Essential. Pour une expérience stable, gardez les mêmes versions des mods et de Minecraft chez tous les joueurs. Les problèmes liés au modpack peuvent être signalés dans les [issues GitHub](https://github.com/neophitt/ng-copypack/issues) ; pour l’installation ou les fonctions d’Essential, consultez plutôt [l’aide d’Essential](https://essential.gg/).
+Pour une partie avec Essential, chaque joueur doit disposer d’une configuration compatible du pack. L’hôte lance un monde solo puis invite ses amis depuis Essential. Pour une expérience stable, gardez les mêmes versions des mods et de Minecraft chez tous les joueurs. Les problèmes liés au modpack peuvent être signalés dans les [issues GitHub](https://github.com/neophitt/alt-nations/issues) ; pour l’installation ou les fonctions d’Essential, consultez plutôt [l’aide d’Essential](https://essential.gg/).
 
 ## 🐛 Bêta et contributions
 
@@ -60,4 +60,4 @@ Les mods sont créés et distribués par leurs auteurs respectifs. Ce projet ne 
 
 ---
 
-**Projet :** [neophitt/ng-copypack](https://github.com/neophitt/ng-copypack) · **État :** bêta · **Version Minecraft :** 1.12.2 · **Forge :** 14.23.5.2859
+**Projet :** [neophitt/alt-nations](https://github.com/neophitt/alt-nations) · **État :** bêta · **Version Minecraft :** 1.12.2 · **Forge :** 14.23.5.2859
